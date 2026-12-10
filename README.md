@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:196c2e&height=180&section=header&text=heyy%2C%20kunal%20here&fontSize=42&fontColor=e6edf3&desc=systems%20%26%20web%20developer&descAlignY=68&descSize=16&descColor=39d353" width="880" alt="heyy, kunal here — systems & web developer" />
+  <img src="https://images.unsplash.com/photo-1755436613059-6ebdd563bb73?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="heyy, kunal here — systems & web developer" width="880" />
 </p>
+
+<h2 align="center">heyy, kunal here — systems &amp; web developer</h2>
 
 <p align="center">
   <sub>systems · linux · bash · c++ · python · sql · web</sub>
@@ -11,15 +13,21 @@
 <!-- PROJECTS:START -->
 <table align="center">
   <tr>
-    <td align="center">
+    <td align="center" width="440">
       <a href="https://github.com/Uw6x6xyUjshe/DeveloperPortfolio">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Uw6x6xyUjshe&repo=DeveloperPortfolio&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=39d353&icon_color=39d353&text_color=8b949e" alt="DeveloperPortfolio" />
+        <img src="https://images.unsplash.com/photo-1763568258844-b31a923568b8?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="DeveloperPortfolio — Linux hardware profiling, automated Bash backup scripts, GitHub REST API parsing, and portfolio site." width="420" />
       </a>
+      <br /><br />
+      <strong>DeveloperPortfolio</strong><br />
+      <sub>linux hardware profiling · bash backup scripts · github rest api · portfolio site</sub>
     </td>
-    <td align="center">
+    <td align="center" width="440">
       <a href="https://github.com/Uw6x6xyUjshe/cse103-lab-LAB3">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Uw6x6xyUjshe&repo=cse103-lab-LAB3&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=39d353&icon_color=39d353&text_color=8b949e" alt="cse103-lab-LAB3" />
+        <img src="https://images.unsplash.com/photo-1787374335712-823b4fa630e7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cGhpc2hpbmd8ZW58MHx8Mnx8fDI%3D" alt="cse103-lab-LAB3 — Linux, shell scripting, Git workflows, and systems documentation." width="420" />
       </a>
+      <br /><br />
+      <strong>cse103-lab-LAB3</strong><br />
+      <sub>linux · shell scripting · git workflows · systems documentation</sub>
     </td>
   </tr>
 </table>
@@ -28,22 +36,20 @@
 <br />
 
 <p align="center">
-  <sub><b>studio workbench</b></sub><br /><br />
-  <img src="https://skillicons.dev/icons?i=linux,bash,cpp,py,mysql,html,css,js,git&theme=dark" alt="Linux, Bash, C++, Python, SQL & Web" />
+  <img src="https://images.unsplash.com/photo-1788790716354-00a65a62bf58?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y29tcHV0aW5nfGVufDB8fDJ8fHwy" alt="Studio Workbench — Linux, Bash, C++, Python, SQL & Web" width="880" />
+  <br />
+  <sub><b>studio workbench</b> — linux · bash · c++ · python · sql · web</sub>
 </p>
 
 <br />
 
 <p align="center">
-  <sub><b>live green contribution graph</b></sub><br /><br />
-  <img src="https://ghchart.rshah.org/39d353/Uw6x6xyUjshe" width="840" alt="Kunal's GitHub contribution chart" />
+  <img src="https://images.unsplash.com/photo-1765351521283-653f5097c383?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Dark green minimalist foliage aesthetic" width="880" />
+  <br />
+  <sub><b>green diorama</b> — always building, always growing</sub>
 </p>
 
 <br />
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:196c2e,100:0d1117&height=90&section=footer" width="880" alt="footer" />
-</p>
 
 <p align="center">
   <a href="https://github.com/Uw6x6xyUjshe">github</a>
