@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <img src="assets/hero-light.svg" alt="heyy, kunal here — systems & web developer" width="880" />
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:196c2e&height=180&section=header&text=heyy%2C%20kunal%20here&fontSize=42&fontColor=e6edf3&desc=systems%20%26%20web%20developer&descAlignY=68&descSize=16&descColor=39d353" width="880" alt="heyy, kunal here — systems & web developer" />
 </p>
 
 <p align="center">
@@ -14,25 +11,15 @@
 <!-- PROJECTS:START -->
 <table align="center">
   <tr>
-    <td align="center" width="440">
+    <td align="center">
       <a href="https://github.com/Uw6x6xyUjshe/DeveloperPortfolio">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-developer-portfolio-dark.svg" />
-          <img src="assets/card-developer-portfolio-light.svg" alt="DeveloperPortfolio — Linux hardware profiling, automated Bash backup scripts, GitHub REST API parsing, and portfolio site." width="432" />
-        </picture>
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Uw6x6xyUjshe&repo=DeveloperPortfolio&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=39d353&icon_color=39d353&text_color=8b949e" alt="DeveloperPortfolio" />
       </a>
-      <br />
-      <sub><b>DeveloperPortfolio</b> — hardware profiling · bash backups · github api</sub>
     </td>
-    <td align="center" width="440">
+    <td align="center">
       <a href="https://github.com/Uw6x6xyUjshe/cse103-lab-LAB3">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-cse103-lab-dark.svg" />
-          <img src="assets/card-cse103-lab-light.svg" alt="cse103-lab-LAB3 — Linux, shell scripting, Git workflows, and systems documentation." width="432" />
-        </picture>
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Uw6x6xyUjshe&repo=cse103-lab-LAB3&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=39d353&icon_color=39d353&text_color=8b949e" alt="cse103-lab-LAB3" />
       </a>
-      <br />
-      <sub><b>cse103-lab-LAB3</b> — shell scripting · git workflows · systems docs</sub>
     </td>
   </tr>
 </table>
@@ -41,36 +28,21 @@
 <br />
 
 <p align="center">
-  <img src="assets/workbench-banner.png" alt="Studio Workbench — Linux, Bash, C++, Python, SQL & Web" width="880" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/workbench-dark.svg" />
-    <img src="assets/workbench-light.svg" alt="Studio Workbench Stack — Linux, Bash, C++, Python, SQL & Web" width="880" />
-  </picture>
+  <sub><b>studio workbench</b></sub><br /><br />
+  <img src="https://skillicons.dev/icons?i=linux,bash,cpp,py,mysql,html,css,js,git&theme=dark" alt="Linux, Bash, C++, Python, SQL & Web" />
 </p>
 
 <br />
 
 <p align="center">
-  <img src="assets/contrib-diorama.png" alt="Green contribution terrarium diorama" width="880" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg" />
-    <img src="assets/contrib-light.svg" alt="Live green contribution diorama" width="880" />
-  </picture>
+  <sub><b>live green contribution graph</b></sub><br /><br />
+  <img src="https://ghchart.rshah.org/39d353/Uw6x6xyUjshe" width="840" alt="Kunal's GitHub contribution chart" />
 </p>
 
 <br />
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-    <img src="assets/footer-light.svg" alt="procedural svg footer" width="880" />
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:196c2e,100:0d1117&height=90&section=footer" width="880" alt="footer" />
 </p>
 
 <p align="center">
