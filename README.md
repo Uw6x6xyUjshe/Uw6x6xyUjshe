@@ -12,7 +12,6 @@
 
 </div>
 
-0x01 // Operator Profile
 
 <div align="center"> <img src="./assets/terminal-whoami.svg" alt="Animated Terminal Profile" width="100%" /> </div>
 
