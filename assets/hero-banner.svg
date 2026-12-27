@@ -1,33 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Uw6x6xyUjshe Red Hat Dark Offensive Security Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Uw6x6xyUjshe Kali Linux Animated Offensive Security Banner">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#020203"/>
-      <stop offset="55%" stop-color="#070305"/>
-      <stop offset="100%" stop-color="#110306"/>
+      <stop offset="0%" stop-color="#02040a"/>
+      <stop offset="50%" stop-color="#040914"/>
+      <stop offset="100%" stop-color="#060f21"/>
     </linearGradient>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ee0000"/>
-      <stop offset="55%" stop-color="#ff1744"/>
-      <stop offset="100%" stop-color="#4a0409"/>
+      <stop offset="0%" stop-color="#2777ff"/>
+      <stop offset="55%" stop-color="#00d9ff"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
     </linearGradient>
     <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ee0000" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ee0000" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#ee0000" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#00d9ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00d9ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00d9ff" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glowLeft" cx="16%" cy="52%" r="44%">
-      <stop offset="0%" stop-color="#990000" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#990000" stop-opacity="0"/>
+    <radialGradient id="glowLeft" cx="15%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#2777ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2777ff" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowRight" cx="82%" cy="50%" r="38%">
-      <stop offset="0%" stop-color="#ee0000" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#ee0000" stop-opacity="0"/>
+    <radialGradient id="glowRight" cx="82%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#00d9ff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00d9ff" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="dragonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="55%" stop-color="#367bf0"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e0a0d" stroke-width="0.7" opacity="0.6"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0d2240" stroke-width="0.7" opacity="0.65"/>
     </pattern>
-    <filter id="neonRed" x="-25%" y="-25%" width="150%" height="150%">
+    <filter id="neonBlue" x="-25%" y="-25%" width="150%" height="150%">
       <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="neonCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -37,29 +49,57 @@
       <rect x="2" y="2" width="1196" height="356" rx="16"/>
     </clipPath>
     <clipPath id="rainClip">
-      <rect x="0" y="38" width="1200" height="272"/>
+      <rect x="0" y="38" width="1200" height="274"/>
     </clipPath>
     <style>
       .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", Consolas, monospace; }
-      .scanline { animation: scan 5.8s linear infinite; }
+      .grid-drift { animation: gridMove 14s linear infinite; }
+      .scanline { animation: scan 4.2s linear infinite; }
+      .scanline2 { animation: scan 6.8s linear infinite -2.1s; }
       .pulse { animation: pulse 2s ease-in-out infinite; }
-      .blink { animation: blink 1s steps(2, start) infinite; }
-      .spin-slow { transform-origin: 985px 176px; animation: spin 20s linear infinite; }
-      .spin-rev { transform-origin: 985px 176px; animation: spinRev 13s linear infinite; }
-      .sweep { transform-origin: 985px 176px; animation: spin 4.4s linear infinite; }
-      .glitch-r { animation: glitchR 3.5s infinite; }
-      .glitch-w { animation: glitchW 3.5s infinite; }
-      .rain1 { animation: rain 6.6s linear infinite; }
-      .rain2 { animation: rain 5.1s linear infinite -1.4s; }
-      .rain3 { animation: rain 7.4s linear infinite -2.6s; }
-      .rain4 { animation: rain 5.6s linear infinite -0.8s; }
-      .packet { stroke-dasharray: 22 140; animation: dash 3.1s linear infinite; }
+      .pulse-slow { animation: pulseSlow 3.4s ease-in-out infinite; }
+      .blink { animation: blink 0.9s steps(2, start) infinite; }
+      .spin-slow { transform-origin: 978px 176px; animation: spin 16s linear infinite; }
+      .spin-med { transform-origin: 978px 176px; animation: spinRev 9s linear infinite; }
+      .spin-fast { transform-origin: 978px 176px; animation: spin 5.5s linear infinite; }
+      .sweep { transform-origin: 978px 176px; animation: spin 3.2s linear infinite; }
+      .ping1 { transform-origin: 978px 176px; animation: ping 2.8s ease-out infinite; }
+      .ping2 { transform-origin: 978px 176px; animation: ping 2.8s ease-out infinite 1.4s; }
+      .dragon-float { animation: floatY 3.6s ease-in-out infinite; }
+      .glitch-c { animation: glitchC 3s infinite; }
+      .glitch-b { animation: glitchB 3s infinite; }
+      .rain1 { animation: rain 4.8s linear infinite; }
+      .rain2 { animation: rain 3.9s linear infinite -1.2s; }
+      .rain3 { animation: rain 5.6s linear infinite -2.4s; }
+      .rain4 { animation: rain 4.3s linear infinite -0.7s; }
+      .rain5 { animation: rain 5.1s linear infinite -3.1s; }
+      .rain6 { animation: rain 3.6s linear infinite -1.9s; }
+      .pkt1 { stroke-dasharray: 28 160; animation: dash 2.4s linear infinite; }
+      .pkt2 { stroke-dasharray: 22 140; animation: dashRev 2.9s linear infinite; }
+      .bar1 { animation: eq 1.1s ease-in-out infinite; transform-origin: bottom; }
+      .bar2 { animation: eq 1.4s ease-in-out infinite 0.2s; transform-origin: bottom; }
+      .bar3 { animation: eq 0.9s ease-in-out infinite 0.4s; transform-origin: bottom; }
+      .bar4 { animation: eq 1.25s ease-in-out infinite 0.1s; transform-origin: bottom; }
+      .bar5 { animation: eq 1.5s ease-in-out infinite 0.35s; transform-origin: bottom; }
+      .tag-wave { animation: tagGlow 2.4s ease-in-out infinite; }
+      .tag-wave2 { animation: tagGlow 2.4s ease-in-out infinite 0.8s; }
+      .tag-wave3 { animation: tagGlow 2.4s ease-in-out infinite 1.6s; }
+      .type-line { stroke-dashoffset: 0; animation: fadePulse 4s ease-in-out infinite; }
+
+      @keyframes gridMove {
+        from { transform: translate(0, 0); }
+        to { transform: translate(32px, 32px); }
+      }
       @keyframes scan {
-        0% { transform: translateY(-60px); }
-        100% { transform: translateY(360px); }
+        0% { transform: translateY(-55px); }
+        100% { transform: translateY(330px); }
       }
       @keyframes pulse {
-        0%, 100% { opacity: 0.45; }
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes pulseSlow {
+        0%, 100% { opacity: 0.72; }
         50% { opacity: 1; }
       }
       @keyframes blink {
@@ -74,152 +114,192 @@
         from { transform: rotate(360deg); }
         to { transform: rotate(0deg); }
       }
-      @keyframes glitchR {
-        0%, 87%, 100% { transform: translate(0, 0); opacity: 0; }
-        89% { transform: translate(-4px, 1px); opacity: 0.85; }
-        91% { transform: translate(3px, -1px); opacity: 0.65; }
-        93% { transform: translate(-2px, 0); opacity: 0.8; }
-        95% { transform: translate(0, 0); opacity: 0; }
+      @keyframes ping {
+        0% { transform: scale(0.35); opacity: 0.85; }
+        100% { transform: scale(1.22); opacity: 0; }
       }
-      @keyframes glitchW {
-        0%, 87%, 100% { transform: translate(0, 0); opacity: 0; }
-        90% { transform: translate(3px, -1px); opacity: 0.5; }
-        92% { transform: translate(-2px, 1px); opacity: 0.4; }
-        94% { transform: translate(0, 0); opacity: 0; }
+      @keyframes floatY {
+        0%, 100% { transform: translate(978px, 176px); }
+        50% { transform: translate(978px, 169px); }
+      }
+      @keyframes glitchC {
+        0%, 84%, 100% { transform: translate(0, 0); opacity: 0; }
+        86% { transform: translate(-4px, 1px); opacity: 0.9; }
+        88% { transform: translate(3px, -1px); opacity: 0.7; }
+        90% { transform: translate(-2px, 0); opacity: 0.85; }
+        92% { transform: translate(0, 0); opacity: 0; }
+      }
+      @keyframes glitchB {
+        0%, 84%, 100% { transform: translate(0, 0); opacity: 0; }
+        87% { transform: translate(4px, -1px); opacity: 0.85; }
+        89% { transform: translate(-3px, 1px); opacity: 0.65; }
+        91% { transform: translate(0, 0); opacity: 0; }
       }
       @keyframes rain {
         0% { transform: translateY(-40px); opacity: 0; }
-        15% { opacity: 0.22; }
-        85% { opacity: 0.22; }
-        100% { transform: translateY(290px); opacity: 0; }
+        15% { opacity: 0.3; }
+        82% { opacity: 0.25; }
+        100% { transform: translateY(295px); opacity: 0; }
       }
       @keyframes dash {
-        to { stroke-dashoffset: -162; }
+        to { stroke-dashoffset: -188; }
+      }
+      @keyframes dashRev {
+        to { stroke-dashoffset: 162; }
+      }
+      @keyframes eq {
+        0%, 100% { transform: scaleY(0.3); opacity: 0.6; }
+        50% { transform: scaleY(1); opacity: 1; }
+      }
+      @keyframes tagGlow {
+        0%, 100% { stroke-opacity: 0.55; }
+        50% { stroke-opacity: 1; }
+      }
+      @keyframes fadePulse {
+        0%, 100% { opacity: 0.75; }
+        50% { opacity: 1; }
       }
     </style>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Deep Obsidian Base -->
+    <!-- Deep Obsidian Kali Base -->
     <rect width="1200" height="360" fill="url(#bg)"/>
-    <rect width="1200" height="360" fill="url(#grid)"/>
+    <g class="grid-drift">
+      <rect x="-32" y="-32" width="1264" height="424" fill="url(#grid)"/>
+    </g>
     <rect width="1200" height="360" fill="url(#glowLeft)"/>
     <rect width="1200" height="360" fill="url(#glowRight)"/>
 
-    <!-- Clipped Hex Rain (never overlaps footer) -->
-    <g clip-path="url(#rainClip)" class="mono" font-size="11.5" fill="#ee0000">
-      <text class="rain1" x="62" y="60">0x7F 0x45 0x4C 0x46</text>
-      <text class="rain2" x="310" y="45" fill="#ff1744">0xDE 0xAD 0xBE 0xEF</text>
-      <text class="rain3" x="560" y="55" fill="#7f1d1d">root uid=0 gid=0</text>
-      <text class="rain4" x="775" y="45" fill="#991b1b">SYN RST 0x22 0x1BB</text>
-      <text class="rain1" x="1030" y="65" fill="#ee0000">0xC3 0x90 0x90</text>
+    <!-- Clipped Animated Matrix / Kali Recon Rain -->
+    <g clip-path="url(#rainClip)" class="mono" font-size="11.5" fill="#00d9ff">
+      <text class="rain1" x="48" y="55">nmap -sC -sV</text>
+      <text class="rain2" x="235" y="45" fill="#367bf0">0x7F 0x45 0x4C 0x46</text>
+      <text class="rain3" x="455" y="60" fill="#0ea5e9">SYN ACK 0x1BB</text>
+      <text class="rain4" x="635" y="45" fill="#2777ff">root㉿kali:~#</text>
+      <text class="rain5" x="800" y="55" fill="#00e5ff">0xDE 0xAD 0xBE 0xEF</text>
+      <text class="rain6" x="1045" y="50" fill="#367bf0">msf6 &gt; exploit</text>
+      <text class="rain2" x="1125" y="75" fill="#00d9ff">0x90</text>
     </g>
 
-    <!-- Moving Crimson Scanline -->
-    <rect class="scanline" x="0" y="38" width="1200" height="48" fill="url(#scanGrad)"/>
+    <!-- Dual Vertical Scanlines -->
+    <rect class="scanline" x="0" y="38" width="1200" height="42" fill="url(#scanGrad)"/>
+    <rect class="scanline2" x="0" y="38" width="1200" height="22" fill="url(#scanGrad)" opacity="0.6"/>
 
-    <!-- Top Terminal Bar -->
-    <rect x="0" y="0" width="1200" height="38" fill="#050203"/>
-    <line x1="0" y1="38" x2="1200" y2="38" stroke="#2d0a0f" stroke-width="1"/>
-    <circle cx="28" cy="19" r="5" fill="#ee0000"/>
-    <circle cx="46" cy="19" r="5" fill="#52525b"/>
-    <circle cx="64" cy="19" r="5" fill="#27272a"/>
-    <text x="92" y="23.5" class="mono" font-size="12.5" fill="#71717a">root@uw6x6xyujshe:~# /opt/redteam</text>
-    <text x="1168" y="23.5" text-anchor="end" class="mono" font-size="11.5" fill="#ee0000">● DARK MODE // RED TEAM</text>
+    <!-- Top Kali Terminal Bar -->
+    <rect x="0" y="0" width="1200" height="38" fill="#030712"/>
+    <line x1="0" y1="38" x2="1200" y2="38" stroke="#132d54" stroke-width="1.2"/>
+    <circle cx="28" cy="19" r="5" fill="#2777ff"/>
+    <circle cx="46" cy="19" r="5" fill="#00d9ff"/>
+    <circle cx="64" cy="19" r="5" fill="#1e3a8a"/>
+    <text x="92" y="23.5" class="mono" font-size="12.5" fill="#94a3b8">┌──(root㉿kali)-[~]/uw6x6xyujshe/offsec</text>
 
-    <!-- Left Circuit Trace -->
-    <path d="M 48 292 L 210 292 L 236 276 L 470 276" fill="none" stroke="#2c0d12" stroke-width="1.5"/>
-    <path class="packet" d="M 48 292 L 210 292 L 236 276 L 470 276" fill="none" stroke="#ee0000" stroke-width="2" filter="url(#neonRed)"/>
+    <!-- Live Animated Signal Bars in Top Right -->
+    <g transform="translate(1008, 12)" fill="#00d9ff">
+      <rect class="bar1" x="0" y="0" width="3" height="14" rx="1"/>
+      <rect class="bar2" x="5.5" y="0" width="3" height="14" rx="1"/>
+      <rect class="bar3" x="11" y="0" width="3" height="14" rx="1"/>
+      <rect class="bar4" x="16.5" y="0" width="3" height="14" rx="1"/>
+      <rect class="bar5" x="22" y="0" width="3" height="14" rx="1"/>
+    </g>
+    <text x="1168" y="23.5" text-anchor="end" class="mono" font-size="11.5" fill="#00d9ff">● KALI // ACTIVE</text>
 
-    <!-- Right-side Crimson Radar + Dark Red Hat / Shadowman Silhouette -->
+    <!-- Animated Circuit Traces with Racing Data Packets -->
+    <path d="M 44 292 L 220 292 L 248 274 L 540 274" fill="none" stroke="#102544" stroke-width="1.5"/>
+    <path class="pkt1" d="M 44 292 L 220 292 L 248 274 L 540 274" fill="none" stroke="#00d9ff" stroke-width="2.2" filter="url(#neonCyan)"/>
+    <path d="M 800 84 L 680 84 L 656 102 L 560 102" fill="none" stroke="#102544" stroke-width="1.3"/>
+    <path class="pkt2" d="M 800 84 L 680 84 L 656 102 L 560 102" fill="none" stroke="#367bf0" stroke-width="2" filter="url(#neonBlue)"/>
+
+    <!-- Right-side Animated Kali Radar + Floating Dragon Emblem -->
     <g>
-      <circle cx="985" cy="176" r="112" fill="none" stroke="#26090d" stroke-width="1.2"/>
-      <circle cx="985" cy="176" r="84" fill="none" stroke="#300a10" stroke-width="1"/>
-      <circle cx="985" cy="176" r="54" fill="none" stroke="#3d0b12" stroke-width="1"/>
-      <line x1="862" y1="176" x2="1108" y2="176" stroke="#290a0e" stroke-width="1"/>
-      <line x1="985" y1="53" x2="985" y2="299" stroke="#290a0e" stroke-width="1"/>
+      <!-- Expanding Sonar Pings -->
+      <circle class="ping1" cx="978" cy="176" r="108" fill="none" stroke="#00d9ff" stroke-width="1.4"/>
+      <circle class="ping2" cx="978" cy="176" r="108" fill="none" stroke="#367bf0" stroke-width="1.2"/>
 
-      <!-- Counter-rotating Dashed Reticles -->
-      <circle class="spin-slow" cx="985" cy="176" r="102" fill="none" stroke="#ee0000" stroke-width="1.5" stroke-dasharray="16 12 4 10" opacity="0.6"/>
-      <circle class="spin-rev" cx="985" cy="176" r="70" fill="none" stroke="#71717a" stroke-width="1.1" stroke-dasharray="20 14" opacity="0.45"/>
+      <!-- Static Radar Grid -->
+      <circle cx="978" cy="176" r="114" fill="none" stroke="#0f2847" stroke-width="1.2"/>
+      <circle cx="978" cy="176" r="84" fill="none" stroke="#13345b" stroke-width="1"/>
+      <circle cx="978" cy="176" r="54" fill="none" stroke="#163e6c" stroke-width="1"/>
+      <line x1="854" y1="176" x2="1102" y2="176" stroke="#102a49" stroke-width="1"/>
+      <line x1="978" y1="52" x2="978" y2="300" stroke="#102a49" stroke-width="1"/>
 
-      <!-- Radar Sweep Wedge -->
-      <path class="sweep" d="M 985 176 L 985 64 A 112 112 0 0 1 1064 97 Z" fill="#ee0000" opacity="0.14"/>
+      <!-- Multi-speed Counter-Rotating Orbital Rings -->
+      <circle class="spin-slow" cx="978" cy="176" r="106" fill="none" stroke="#367bf0" stroke-width="1.7" stroke-dasharray="18 10 4 10" opacity="0.78"/>
+      <circle class="spin-med" cx="978" cy="176" r="76" fill="none" stroke="#00d9ff" stroke-width="1.3" stroke-dasharray="22 14" opacity="0.7"/>
+      <circle class="spin-fast" cx="978" cy="176" r="46" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="8 10" opacity="0.45"/>
 
-      <!-- Red Hat / Shadowman Silhouette -->
-      <g transform="translate(985, 178)">
-        <!-- Dark Trench Shoulders -->
-        <path d="M -56 58 C -52 24 -36 12 0 12 C 36 12 52 24 56 58 Z" fill="#050203" stroke="#3f0d14" stroke-width="1.4"/>
-        <!-- Collar -->
-        <path d="M -22 14 L 0 38 L 22 14" fill="none" stroke="#ee0000" stroke-width="1.6" opacity="0.8"/>
-        <!-- Shadowed Head -->
-        <ellipse cx="0" cy="-4" rx="22" ry="26" fill="#020203"/>
-        <!-- Glowing Crimson Slit Eyes -->
-        <rect class="pulse" x="-13" y="-6" width="9" height="2.8" rx="1" fill="#ff1744" filter="url(#neonRed)"/>
-        <rect class="pulse" x="4" y="-6" width="9" height="2.8" rx="1" fill="#ff1744" filter="url(#neonRed)"/>
-        <!-- Iconic Red Fedora Brim -->
-        <ellipse cx="0" cy="-22" rx="54" ry="12" transform="rotate(-6 0 -22)" fill="#990000" stroke="#ee0000" stroke-width="1.4"/>
-        <!-- Red Fedora Crown -->
-        <path d="M -28 -25 L -22 -56 C -18 -64 -8 -61 0 -58 C 8 -61 18 -64 22 -56 L 28 -25 Z" transform="rotate(-6 0 -25)" fill="#cc0000" stroke="#ff1744" stroke-width="1.2"/>
-        <!-- Black Hat Band -->
-        <path d="M -27 -27 Q 0 -20 27 -27 L 26 -35 Q 0 -28 -26 -35 Z" transform="rotate(-6 0 -27)" fill="#050203"/>
+      <!-- Smooth Sweeping Radar Beam -->
+      <path class="sweep" d="M 978 176 L 978 62 A 114 114 0 0 1 1068 104 Z" fill="#00d9ff" opacity="0.16"/>
+
+      <!-- Stylized Floating Kali-Inspired Cyber Dragon Silhouette -->
+      <g class="dragon-float" filter="url(#neonCyan)">
+        <!-- Outer Curved Spine / Tail Arc -->
+        <path d="M -52 -18 C -22 -48 26 -50 48 -20 C 32 -32 4 -34 -18 -14 C -2 -20 18 -16 32 -2 C 16 -8 -4 -4 -14 10 C 4 8 24 14 42 28 C 20 26 2 22 -14 26 C -30 30 -44 40 -52 54 C -48 34 -38 18 -20 8 C -36 10 -46 18 -54 28 C -52 10 -42 -4 -26 -10 C -38 -12 -46 -12 -52 -18 Z"
+              fill="url(#dragonGrad)" stroke="#7dd3fc" stroke-width="1" opacity="0.96"/>
+        <!-- Sharp Upper Wing Fin -->
+        <path d="M -12 -30 C 10 -54 44 -54 58 -36 C 40 -40 20 -34 2 -18 Z"
+              fill="#00d9ff" opacity="0.88"/>
+        <!-- Head Spike & Glowing Eye -->
+        <path d="M 38 -22 L 58 -16 L 44 -6 L 48 6 L 30 -6 Z"
+              fill="#e0f2fe" opacity="0.95"/>
+        <circle class="pulse" cx="42" cy="-14" r="2.6" fill="#02040a"/>
       </g>
 
       <!-- Target Blips -->
-      <circle class="pulse" cx="1056" cy="120" r="3.4" fill="#ff1744" filter="url(#neonRed)"/>
-      <circle class="pulse" cx="914" cy="226" r="2.8" fill="#ee0000" filter="url(#neonRed)"/>
-      <circle class="pulse" cx="1038" cy="238" r="2.5" fill="#71717a"/>
+      <circle class="pulse" cx="1054" cy="116" r="3.6" fill="#00e5ff" filter="url(#neonCyan)"/>
+      <circle class="pulse" cx="904" cy="232" r="3.2" fill="#367bf0" filter="url(#neonBlue)"/>
+      <circle class="pulse" cx="1038" cy="242" r="2.8" fill="#e2e8f0"/>
     </g>
 
     <!-- Left Main Typography Block -->
     <g transform="translate(64, 108)">
-      <text x="0" y="0" class="mono" font-size="14" fill="#ee0000" letter-spacing="1.4">
-        # ./engage.sh --profile=red-hat
+      <text x="0" y="0" class="mono type-line" font-size="14" fill="#00d9ff" letter-spacing="1.4">
+        └─# ./kali_engage.sh --stealth --mode=redteam
       </text>
 
-      <!-- Glitch Shadows -->
-      <text x="0" y="68" class="mono glitch-r" font-size="56" font-weight="800" fill="#ee0000" letter-spacing="1.2">
+      <!-- RGB Electric Glitch Shadows -->
+      <text x="0" y="68" class="mono glitch-c" font-size="56" font-weight="800" fill="#00e5ff" letter-spacing="1.2">
         Uw6x6xyUjshe
       </text>
-      <text x="0" y="68" class="mono glitch-w" font-size="56" font-weight="800" fill="#d4d4d8" letter-spacing="1.2">
+      <text x="0" y="68" class="mono glitch-b" font-size="56" font-weight="800" fill="#2777ff" letter-spacing="1.2">
         Uw6x6xyUjshe
       </text>
       <!-- Main Handle -->
-      <text x="0" y="68" class="mono" font-size="56" font-weight="800" fill="#f4f4f5" letter-spacing="1.2">
-        Uw6x6xyUjshe<tspan class="blink" fill="#ee0000">_</tspan>
+      <text x="0" y="68" class="mono" font-size="56" font-weight="800" fill="#f8fafc" letter-spacing="1.2">
+        Uw6x6xyUjshe<tspan class="blink" fill="#00d9ff">_</tspan>
       </text>
 
       <!-- Accent Rule -->
-      <rect x="0" y="88" width="465" height="3" rx="1.5" fill="url(#accent)"/>
+      <rect x="0" y="88" width="470" height="3" rx="1.5" fill="url(#accent)" filter="url(#neonBlue)"/>
 
       <!-- Subtitle -->
-      <text x="0" y="122" class="mono" font-size="15.5" font-weight="600" fill="#a1a1aa" letter-spacing="2.2">
-        OFFENSIVE SECURITY  //  RED TEAM  //  AI AUTOMATION
+      <text x="0" y="122" class="mono" font-size="15.5" font-weight="600" fill="#94a3b8" letter-spacing="2.1">
+        KALI LINUX  //  OFFENSIVE SECURITY  //  AI AUTOMATION
       </text>
 
-      <!-- Minimal Dark Crimson Tag Pills -->
+      <!-- Animated Glowing Tag Pills -->
       <g transform="translate(0, 144)" class="mono" font-size="11.5" font-weight="600">
-        <rect x="0" y="0" width="138" height="26" rx="4" fill="#120507" stroke="#ee0000" stroke-width="1"/>
-        <text x="69" y="17" text-anchor="middle" fill="#ff4d6d">ETHICAL HACKING</text>
+        <rect class="tag-wave" x="0" y="0" width="138" height="26" rx="4" fill="#061224" stroke="#00d9ff" stroke-width="1.2"/>
+        <text x="69" y="17" text-anchor="middle" fill="#7dd3fc">ETHICAL HACKING</text>
 
-        <rect x="150" y="0" width="128" height="26" rx="4" fill="#0d0d10" stroke="#52525b" stroke-width="1"/>
-        <text x="214" y="17" text-anchor="middle" fill="#d4d4d8">PYTHON • C++</text>
+        <rect class="tag-wave2" x="150" y="0" width="128" height="26" rx="4" fill="#071122" stroke="#367bf0" stroke-width="1.2"/>
+        <text x="214" y="17" text-anchor="middle" fill="#e2e8f0">PYTHON • C++</text>
 
-        <rect x="290" y="0" width="144" height="26" rx="4" fill="#120507" stroke="#991b1b" stroke-width="1"/>
-        <text x="362" y="17" text-anchor="middle" fill="#fca5a5">LINUX • REPOGUARD</text>
+        <rect class="tag-wave3" x="290" y="0" width="150" height="26" rx="4" fill="#061224" stroke="#0ea5e9" stroke-width="1.2"/>
+        <text x="365" y="17" text-anchor="middle" fill="#38bdf8">KALI • REPOGUARD</text>
       </g>
     </g>
 
-    <!-- Solid Dark Footer Bar (clean separation) -->
-    <rect x="0" y="314" width="1200" height="46" fill="#040203"/>
-    <line x1="0" y1="314" x2="1200" y2="314" stroke="#24090d" stroke-width="1"/>
-    <g class="mono" font-size="11" fill="#71717a">
-      <text x="64" y="341">STATUS: <tspan fill="#ee0000">ACTIVE</tspan></text>
-      <text x="195" y="341">ENV: <tspan fill="#d4d4d8">DEBIAN WSL • BLACKARCH • KALI</tspan></text>
-      <text x="1136" y="341" text-anchor="end">SCOPE: <tspan fill="#ff1744">AUTHORIZED TARGETS ONLY</tspan></text>
+    <!-- Solid Dark Footer Bar -->
+    <rect x="0" y="314" width="1200" height="46" fill="#02050c"/>
+    <line x1="0" y1="314" x2="1200" y2="314" stroke="#112a4d" stroke-width="1.2"/>
+    <g class="mono" font-size="11" fill="#64748b">
+      <text x="64" y="341">STATUS: <tspan class="pulse-slow" fill="#00d9ff">ONLINE</tspan></text>
+      <text x="195" y="341">ENV: <tspan fill="#cbd5e1">KALI • DEBIAN WSL • BLACKARCH</tspan></text>
+      <text x="1136" y="341" text-anchor="end">SCOPE: <tspan fill="#367bf0">AUTHORIZED TARGETS ONLY</tspan></text>
     </g>
   </g>
 
-  <!-- Crisp Crimson Outer Border -->
-  <rect x="1" y="1" width="1198" height="358" rx="16" fill="none" stroke="url(#accent)" stroke-width="1.6" opacity="0.7"/>
+  <!-- Crisp Electric Outer Border -->
+  <rect x="1" y="1" width="1198" height="358" rx="16" fill="none" stroke="url(#accent)" stroke-width="1.6" opacity="0.8"/>
 </svg>
