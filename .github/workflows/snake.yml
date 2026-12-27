@@ -1,36 +1,44 @@
-name: Generate Dark Contribution Snake
+name: Generate 3D Red Hat Contribution Graph
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    # Runs daily at 00:20 UTC (staggered after snake.yml and stats.yml)
+    - cron: "20 0 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
+    paths:
+      - ".github/workflows/profile-3d.yml"
+      - ".github/workflows/3d-redhat-setting.json"
 
 permissions:
   contents: write
 
 jobs:
-  generate:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
-
+    name: generate-github-profile-3d-contrib
     steps:
-      - name: Generate contribution snake SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ee0000&color_dots=#090405,#3d080c,#730c12,#b80d18,#ff1744
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Push SVGs to output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
+      - name: Generate 3D contribution SVGs
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/workflows/3d-redhat-setting.json
+
+      - name: Commit & Push 3D SVGs
+        shell: bash
+        run: |
+          git add profile-3d-contrib/
+          if git diff --cached --quiet; then
+            echo "3D contribution graph unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh 3D Red Hat contribution graph"
+          git push
