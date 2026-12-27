@@ -1,95 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 56" width="920" height="56" role="img" aria-label="Animated red-team radar and packet oscilloscope divider">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 56" width="920" height="56" role="img" aria-label="Animated dark Red Hat radar and packet oscilloscope divider">
   <defs>
     <linearGradient id="baseLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f5a0" stop-opacity="0.06"/>
-      <stop offset="20%" stop-color="#00f5a0" stop-opacity="0.35"/>
-      <stop offset="50%" stop-color="#00d9f5" stop-opacity="0.55"/>
-      <stop offset="80%" stop-color="#ff2e63" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#ff2e63" stop-opacity="0.06"/>
+      <stop offset="0%" stop-color="#ee0000" stop-opacity="0.06"/>
+      <stop offset="25%" stop-color="#991b1b" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#ee0000" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#991b1b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ee0000" stop-opacity="0.06"/>
     </linearGradient>
-    <filter id="glowG" x="-20%" y="-80%" width="140%" height="260%">
-      <feGaussianBlur stdDeviation="2" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
     <filter id="glowR" x="-20%" y="-80%" width="140%" height="260%">
-      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     <style>
-      .mono { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; font-size: 9.5px; letter-spacing: 1px; }
-      .pulseA { stroke-dasharray: 120 820; animation: travel 3.1s linear infinite; }
-      .pulseB { stroke-dasharray: 96 844; animation: travelRev 3.7s linear infinite; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; font-size: 9.5px; letter-spacing: 1.1px; }
+      .pulseA { stroke-dasharray: 120 820; animation: travel 3s linear infinite; }
+      .pulseB { stroke-dasharray: 96 844; animation: travelRev 3.6s linear infinite; }
       .spin { transform-origin: 460px 28px; animation: spin 7s linear infinite; }
       .spinRev { transform-origin: 460px 28px; animation: spinRev 5s linear infinite; }
       .lock { animation: lockPulse 1.8s ease-in-out infinite; }
       .ping { transform-origin: 460px 28px; animation: ping 2.4s ease-out infinite; }
       .tagPulse { animation: tagFade 2.6s ease-in-out infinite; }
-      @keyframes travel {
-        from { stroke-dashoffset: 940; }
-        to { stroke-dashoffset: 0; }
-      }
-      @keyframes travelRev {
-        from { stroke-dashoffset: -940; }
-        to { stroke-dashoffset: 0; }
-      }
-      @keyframes spin {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
-      @keyframes spinRev {
-        from { transform: rotate(360deg); }
-        to { transform: rotate(0deg); }
-      }
-      @keyframes lockPulse {
-        0%, 100% { opacity: 0.4; }
-        50% { opacity: 1; }
-      }
-      @keyframes ping {
-        0% { transform: scale(0.45); opacity: 0.85; }
-        100% { transform: scale(1.9); opacity: 0; }
-      }
-      @keyframes tagFade {
-        0%, 100% { opacity: 0.35; }
-        50% { opacity: 0.9; }
-      }
+      @keyframes travel { from { stroke-dashoffset: 940; } to { stroke-dashoffset: 0; } }
+      @keyframes travelRev { from { stroke-dashoffset: -940; } to { stroke-dashoffset: 0; } }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes lockPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes ping { 0% { transform: scale(0.45); opacity: 0.85; } 100% { transform: scale(1.9); opacity: 0; } }
+      @keyframes tagFade { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.9; } }
     </style>
   </defs>
 
-  <!-- Subtle Horizontal Circuit Trace -->
   <path d="M 0 28 L 160 28 L 172 19 L 210 19 L 222 28 L 436 28 M 484 28 L 698 28 L 710 37 L 748 37 L 760 28 L 920 28"
         fill="none" stroke="url(#baseLine)" stroke-width="1.3"/>
 
-  <!-- Left & Right Traveling Oscilloscope / Packet Pulses -->
   <path class="pulseA"
-        d="M 0 28 L 160 28 L 172 19 L 210 19 L 222 28 L 288 28 L 296 15 L 304 41 L 314 20 L 322 28 L 440 28"
-        fill="none" stroke="#00f5a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowG)"/>
+        d="M 0 28 L 160 28 L 172 19 L 210 19 L 222 28 L 288 28 L 296 14 L 304 42 L 314 19 L 322 28 L 440 28"
+        fill="none" stroke="#ee0000" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowR)"/>
   <path class="pulseB"
-        d="M 920 28 L 760 28 L 748 37 L 710 37 L 698 28 L 632 28 L 624 41 L 616 15 L 606 36 L 598 28 L 480 28"
-        fill="none" stroke="#ff2e63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowR)"/>
+        d="M 920 28 L 760 28 L 748 37 L 710 37 L 698 28 L 632 28 L 624 42 L 616 14 L 606 37 L 598 28 L 480 28"
+        fill="none" stroke="#ff1744" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowR)"/>
 
-  <!-- Circuit Node Solder Dots -->
-  <circle cx="160" cy="28" r="2.2" fill="#00f5a0" opacity="0.65"/>
-  <circle cx="222" cy="28" r="2.2" fill="#00d9f5" opacity="0.65"/>
-  <circle cx="698" cy="28" r="2.2" fill="#00d9f5" opacity="0.65"/>
-  <circle cx="760" cy="28" r="2.2" fill="#ff2e63" opacity="0.65"/>
+  <circle cx="160" cy="28" r="2.2" fill="#ee0000" opacity="0.75"/>
+  <circle cx="222" cy="28" r="2.2" fill="#71717a" opacity="0.7"/>
+  <circle cx="698" cy="28" r="2.2" fill="#71717a" opacity="0.7"/>
+  <circle cx="760" cy="28" r="2.2" fill="#ff1744" opacity="0.75"/>
 
-  <!-- Center Radar Ping & Rotating Crosshair Reticle -->
-  <circle class="ping" cx="460" cy="28" r="14" fill="none" stroke="#00f5a0" stroke-width="1.2"/>
-  <circle class="spin" cx="460" cy="28" r="18" fill="none" stroke="#00f5a0" stroke-width="1.2" stroke-dasharray="6 5 2 5" opacity="0.8"/>
-  <circle class="spinRev" cx="460" cy="28" r="11" fill="none" stroke="#ff2e63" stroke-width="1.2" stroke-dasharray="9 6" opacity="0.85"/>
-  <line x1="438" y1="28" x2="447" y2="28" stroke="#00d9f5" stroke-width="1.2" opacity="0.8"/>
-  <line x1="473" y1="28" x2="482" y2="28" stroke="#00d9f5" stroke-width="1.2" opacity="0.8"/>
-  <line x1="460" y1="6" x2="460" y2="15" stroke="#00d9f5" stroke-width="1.2" opacity="0.8"/>
-  <line x1="460" y1="41" x2="460" y2="50" stroke="#00d9f5" stroke-width="1.2" opacity="0.8"/>
-  <polygon class="lock" points="460,22 466,28 460,34 454,28" fill="#ff2e63" filter="url(#glowR)"/>
+  <circle class="ping" cx="460" cy="28" r="14" fill="none" stroke="#ee0000" stroke-width="1.2"/>
+  <circle class="spin" cx="460" cy="28" r="18" fill="none" stroke="#ee0000" stroke-width="1.2" stroke-dasharray="6 5 2 5" opacity="0.85"/>
+  <circle class="spinRev" cx="460" cy="28" r="11" fill="none" stroke="#a1a1aa" stroke-width="1" stroke-dasharray="9 6" opacity="0.65"/>
+  <line x1="438" y1="28" x2="447" y2="28" stroke="#71717a" stroke-width="1.2" opacity="0.85"/>
+  <line x1="473" y1="28" x2="482" y2="28" stroke="#71717a" stroke-width="1.2" opacity="0.85"/>
+  <line x1="460" y1="6" x2="460" y2="15" stroke="#71717a" stroke-width="1.2" opacity="0.85"/>
+  <line x1="460" y1="41" x2="460" y2="50" stroke="#71717a" stroke-width="1.2" opacity="0.85"/>
+  <polygon class="lock" points="460,22 466,28 460,34 454,28" fill="#ee0000" filter="url(#glowR)"/>
 
-  <!-- Subtle Telemetry Labels -->
-  <text class="mono tagPulse" x="18" y="21" fill="#00f5a0">0x00 // SYN►</text>
-  <text class="mono tagPulse" x="902" y="21" text-anchor="end" fill="#ff2e63">◄ACK // 0xFF</text>
+  <text class="mono tagPulse" x="18" y="21" fill="#ee0000">0x00 // SYN►</text>
+  <text class="mono tagPulse" x="902" y="21" text-anchor="end" fill="#a1a1aa">◄ACK // 0xFF</text>
 </svg>
