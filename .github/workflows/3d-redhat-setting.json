@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-redhat-dark.svg",
+  "backgroundColor": "#050203",
+  "foregroundColor": "#d4d4d8",
+  "strongColor": "#ee0000",
+  "weakColor": "#71717a",
+  "radarColor": "#ff1744",
+  "growingAnimation": true,
+  "contribColors": [
+    "#12080a",
+    "#3d080c",
+    "#730c12",
+    "#b80d18",
+    "#ff1744"
+  ]
+}
